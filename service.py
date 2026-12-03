@@ -1559,7 +1559,7 @@ AVAILABLE_MODELS = {
             "supports_start_frame": True,
             "supports_end_frame": True,
             "supports_reference_images": True,
-            "max_reference_images": 10,
+            "max_reference_images": 15,
             "supported_modes": ["TextToVideo", "ImageToVideo", "ReferenceToVideo"],
             "supported_frame_modes": ["single", "startend"],
             "supported_sizes": ["16:9", "9:16", "1:1"],
