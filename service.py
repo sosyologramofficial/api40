@@ -1603,7 +1603,7 @@ AVAILABLE_MODELS = {
         {
             "id": "seedance_2_5",
             "name": "Seedance 2.5",
-            "description": "Seedance 2.5 by BytePlus (2.0 Mini) - MAX: 720p:10sn, 480p:15sn",
+            "description": "Seedance 2.5 by BytePlus - MAX: 720p:10sn, 480p:15sn",
             "credit": 5,
             "supports_start_frame": True,
             "supports_end_frame": True,
